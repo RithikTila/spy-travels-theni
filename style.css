@@ -770,3 +770,183 @@ footer small {
   .contact-details { display: grid; grid-template-columns: 1fr 1fr; }
   footer { justify-content: center; text-align: center; }
 }
+
+/* NEW LIGHT THEME - CHAMPAGNE & DUSTY ROSE */
+
+body.light-theme {
+  --bg: #F8F3EB;
+  --card: #FFFFFF;
+  --card-light: #F0E7DF;
+  --red: #A66F5B;
+  --red-dark: #855341;
+  --white: #49362F;
+  --muted: #796B62;
+  --border: #E5D9CF;
+
+  background: var(--bg);
+  color: var(--white);
+}
+
+body.light-theme .topbar {
+  background: #49362F;
+  color: #FFFFFF;
+}
+
+body.light-theme .header {
+  background: #FFFCF8;
+  border-color: var(--border);
+}
+
+body.light-theme nav a {
+  color: #49362F;
+}
+
+body.light-theme nav a:hover,
+body.light-theme nav a.active {
+  color: #A66F5B;
+}
+
+body.light-theme nav .nav-book {
+  background: #49362F;
+  color: #FFFFFF;
+}
+
+body.light-theme .hero {
+  background:
+    radial-gradient(circle at 80% 50%, #E9D8D0 0%, transparent 40%),
+    linear-gradient(120deg, #FFFCF8, #F8F3EB);
+}
+
+body.light-theme .hero h1 span,
+body.light-theme .section h2 span {
+  color: #A66F5B;
+}
+
+body.light-theme .vehicles,
+body.light-theme .quick-info {
+  background: #F0E7DF;
+}
+
+body.light-theme .about,
+body.light-theme .services,
+body.light-theme .contact {
+  background: #F8F3EB;
+}
+
+body.light-theme .vehicle-card,
+body.light-theme .service-grid article {
+  background: #FFFCF8;
+  border-color: #E5D9CF;
+}
+
+body.light-theme .vehicle-card.featured {
+  background: #E9D8D0;
+}
+
+body.light-theme .vehicle-icon {
+  background: #F0E7DF;
+  color: #A66F5B;
+}
+
+body.light-theme .vehicle-card a,
+body.light-theme .section-tag,
+body.light-theme .eyebrow {
+  color: #A66F5B;
+}
+
+body.light-theme .booking {
+  background: #E9D8D0;
+  color: #49362F;
+}
+
+body.light-theme .booking-info h2,
+body.light-theme .booking-info > p {
+  color: #49362F;
+}
+
+body.light-theme .booking-info .section-tag {
+  color: #855341;
+}
+
+body.light-theme .phone-list small,
+body.light-theme .contact-details small {
+  color: #796B62;
+}
+
+body.light-theme .booking-form {
+  background: #FFFCF8;
+  color: #49362F;
+  border-color: #E5D9CF;
+}
+
+body.light-theme .form-grid label {
+  color: #49362F;
+}
+
+body.light-theme .form-grid input,
+body.light-theme .form-grid select,
+body.light-theme .form-grid textarea {
+  background: #FFFFFF;
+  color: #49362F;
+  border-color: #E5D9CF;
+}
+
+body.light-theme .secondary {
+  color: #49362F;
+  border-color: #D9C9BB;
+}
+
+body.light-theme .logo-circle {
+  background: #FFFFFF;
+  border-color: #E9D8D0;
+}
+
+body.light-theme .floating-card {
+  background: #FFFFFF;
+  color: #49362F;
+}
+
+body.light-theme .circle {
+  border-color: rgba(166,111,91,.3);
+}
+
+body.light-theme .circle-outer {
+  box-shadow: 0 0 0 28px rgba(166,111,91,.04),
+              0 0 0 55px rgba(73,54,47,.025);
+}
+
+body.light-theme .circle-middle {
+  border-color: rgba(166,111,91,.3);
+}
+
+body.light-theme .circle-inner {
+  border-color: rgba(166,111,91,.25);
+}
+
+body.light-theme .hero-features,
+body.light-theme .quick-item p {
+  color: #796B62;
+}
+
+body.light-theme footer {
+  background: #49362F;
+  color: #FFFFFF;
+}
+
+body.light-theme .theme-toggle {
+  background: #F0E7DF;
+  color: #49362F;
+  border-color: #D9C9BB;
+}
+
+body.light-theme .back-top {
+  background: #49362F;
+  color: #FFFFFF;
+}
+
+@media(max-width:780px) {
+  body.light-theme nav {
+    background: #FFFCF8;
+  }
+}
+

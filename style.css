@@ -1197,3 +1197,74 @@ img {
         bottom: 15px;
     }
 }
+
+/* Fix mobile theme toggle */
+@media (max-width: 768px) {
+    .nav-links .theme-toggle {
+        width: 44px !important;
+        height: 44px;
+        min-width: 44px;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent !important;
+        color: var(--white) !important;
+        border: 1px solid var(--border);
+        border-radius: 50%;
+        font-size: 20px;
+        margin-top: 5px;
+    }
+
+    .nav-links .btn {
+        width: 100%;
+        text-align: center;
+        margin-top: 5px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        background: var(--card);
+        padding: 20px 5%;
+        gap: 12px;
+        max-height: calc(100vh - 90px);
+        overflow-y: auto;
+    }
+
+    .nav-links a {
+        padding: 10px 0;
+        font-size: 16px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        right: 15px;
+        bottom: 75px;
+        z-index: 100;
+    }
+
+    .hero-buttons {
+        padding-bottom: 15px;
+    }
+
+    .hero {
+        padding-top: 35px;
+        padding-bottom: 45px;
+    }
+
+    .hero-text p {
+        padding: 0 5px;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
+

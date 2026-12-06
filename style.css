@@ -950,34 +950,6 @@ body.light-theme .back-top {
   }
 }
 
-/* =========================================
-   SPY TRAVELS - RESPONSIVE DESIGN
-========================================= */
-
-html,
-body {
-    width: 100%;
-    overflow-x: hidden;
-}
-
-img {
-    max-width: 100%;
-}
-
-/* Tablet and smaller laptops */
-@media (max-width: 1050px) {
-    nav {
-        gap: 15px;
-    }
-
-    nav a {
-        font-size: 12px;
-    }
-
-    .vehicle-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
     .hero-container {
         gap: 15px;
     }
@@ -988,8 +960,57 @@ img {
     }
 }
 
-/* Mobile and tablet */
+/* ==========================================
+   SPY TRAVELS - FINAL RESPONSIVE CSS
+   Matches your actual HTML classes
+========================================== */
+
+/* Theme toggle - desktop and mobile */
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: #292D34;
+    color: #F5F5F5;
+    border: 1px solid #454A53;
+    border-radius: 50%;
+    font-size: 19px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+body.light-theme .theme-toggle {
+    background: #F0E7DF;
+    color: #49362F;
+    border-color: #D9C9BB;
+}
+
+@media (max-width: 1050px) {
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .vehicle-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* TABLETS AND MOBILE */
 @media (max-width: 780px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
 
     /* HEADER */
     .header {
@@ -1006,14 +1027,13 @@ img {
     }
 
     .brand img {
-        width: 50px;
-        height: 50px;
+        width: 49px;
+        height: 49px;
         flex-shrink: 0;
     }
 
     .brand h2 {
         font-size: 19px;
-        letter-spacing: -1px;
     }
 
     .brand small {
@@ -1023,10 +1043,10 @@ img {
 
     .menu-btn {
         display: block;
-        font-size: 28px;
+        cursor: pointer;
+        font-size: 27px;
         padding: 5px;
         flex-shrink: 0;
-        z-index: 1002;
     }
 
     /* MOBILE NAVIGATION */
@@ -1039,8 +1059,8 @@ img {
         width: 100%;
         max-height: calc(100dvh - 76px);
         overflow-y: auto;
-        background: #202329;
         padding: 15px 7% 25px;
+        background: #202329;
         flex-direction: column;
         align-items: stretch;
         gap: 0;
@@ -1053,9 +1073,9 @@ img {
     }
 
     nav a {
-        display: block;
         width: 100%;
-        padding: 12px 0;
+        display: block;
+        padding: 13px 0;
         font-size: 16px;
     }
 
@@ -1064,30 +1084,33 @@ img {
     }
 
     nav .nav-book {
-        display: block;
         width: 100%;
         text-align: center;
-        margin-top: 12px;
         padding: 14px;
+        margin-top: 12px;
     }
 
-    /* THEME TOGGLE - FIX WHITE BAR */
     nav .theme-toggle {
-        display: flex !important;
-        align-items: center;
-        justify-content: center;
-        width: 44px !important;
-        min-width: 44px;
+        width: 44px;
         height: 44px;
-        padding: 0;
-        margin: 12px 0;
-        border: 1px solid var(--border);
-        border-radius: 50%;
-        background: var(--card-light);
-        color: var(--white);
-        font-size: 20px;
-        cursor: pointer;
-        flex-shrink: 0;
+        min-width: 44px;
+        margin: 14px 0 0;
+        align-self: flex-start;
+    }
+
+    /* LIGHT THEME MOBILE MENU */
+    body.light-theme nav {
+        background: #FFFCF8;
+    }
+
+    body.light-theme nav a {
+        color: #49362F;
+        border-color: #E5D9CF;
+    }
+
+    body.light-theme nav .nav-book {
+        background: #49362F;
+        color: white;
     }
 
     /* HERO */
@@ -1099,9 +1122,9 @@ img {
         width: 90%;
         min-height: auto;
         grid-template-columns: 1fr;
-        text-align: center;
-        padding: 65px 0 35px;
         gap: 25px;
+        padding: 55px 0 35px;
+        text-align: center;
     }
 
     .hero-content {
@@ -1109,47 +1132,42 @@ img {
     }
 
     .hero h1 {
-        font-size: clamp(38px, 8vw, 55px);
+        font-size: clamp(36px, 8vw, 55px);
         letter-spacing: -2px;
         margin: 20px 0;
     }
 
     .hero-content > p {
         max-width: 100%;
+        margin: auto;
         font-size: 15px;
-        margin: 0 auto;
     }
 
     .hero-buttons {
         justify-content: center;
-        gap: 12px;
         margin-top: 25px;
-    }
-
-    .hero-buttons .btn {
-        min-width: 150px;
     }
 
     .hero-features {
         justify-content: center;
-        margin-top: 30px;
-        gap: 15px;
+        margin-top: 28px;
+        gap: 12px;
     }
 
     /* LOGO CIRCLE */
     .hero-art {
-        min-height: 350px;
         width: 100%;
+        min-height: 350px;
     }
 
     .circle-outer {
-        width: 330px;
-        height: 330px;
+        width: 320px;
+        height: 320px;
     }
 
     .circle-middle {
-        width: 255px;
-        height: 255px;
+        width: 250px;
+        height: 250px;
     }
 
     .circle-inner {
@@ -1165,7 +1183,6 @@ img {
     .floating-card {
         right: 0;
         bottom: 5px;
-        padding: 12px 15px;
     }
 
     /* QUICK INFO */
@@ -1204,7 +1221,6 @@ img {
     /* SERVICES */
     .service-grid {
         grid-template-columns: 1fr;
-        gap: 15px;
     }
 
     /* BOOKING */
@@ -1235,7 +1251,6 @@ img {
 
     /* FOOTER */
     footer {
-        padding: 25px 6%;
         justify-content: center;
         text-align: center;
     }
@@ -1245,7 +1260,7 @@ img {
         width: 52px;
         height: 52px;
         right: 15px;
-        bottom: 85px;
+        bottom: 80px;
         z-index: 999;
     }
 
@@ -1254,24 +1269,9 @@ img {
         bottom: 145px;
         z-index: 999;
     }
-
-    /* LIGHT THEME MOBILE NAV */
-    body.light-theme nav {
-        background: #FFFCF8;
-    }
-
-    body.light-theme nav a {
-        color: #49362F;
-    }
-
-    body.light-theme nav .theme-toggle {
-        background: #F0E7DF;
-        color: #49362F;
-        border-color: #D9C9BB;
-    }
 }
 
-/* Small mobile phones */
+/* SMALL MOBILE PHONES */
 @media (max-width: 480px) {
 
     .header {
@@ -1279,8 +1279,8 @@ img {
     }
 
     .brand img {
-        width: 46px;
-        height: 46px;
+        width: 45px;
+        height: 45px;
     }
 
     .brand h2 {
@@ -1298,8 +1298,8 @@ img {
     }
 
     .hero h1 {
-        font-size: 38px;
-        line-height: 1.15;
+        font-size: 36px;
+        line-height: 1.2;
     }
 
     .hero-content > p {
@@ -1318,27 +1318,26 @@ img {
 
     .hero-features {
         font-size: 11px;
-        gap: 12px;
     }
 
     /* LOGO */
     .hero-art {
-        min-height: 290px;
+        min-height: 285px;
     }
 
     .circle-outer {
-        width: 270px;
-        height: 270px;
+        width: 265px;
+        height: 265px;
     }
 
     .circle-middle {
-        width: 215px;
-        height: 215px;
+        width: 210px;
+        height: 210px;
     }
 
     .circle-inner {
-        width: 160px;
-        height: 160px;
+        width: 155px;
+        height: 155px;
     }
 
     .logo-circle {
@@ -1350,7 +1349,7 @@ img {
     .floating-card {
         right: -5px;
         bottom: 0;
-        padding: 9px 12px;
+        padding: 10px 12px;
     }
 
     /* VEHICLES */
@@ -1387,15 +1386,9 @@ img {
         display: grid;
         grid-template-columns: 1fr;
     }
-
-    /* FLOATING BUTTONS */
-    .whatsapp-float {
-        right: 14px;
-        bottom: 80px;
-    }
 }
 
-/* Extra-small screens */
+/* VERY SMALL PHONES */
 @media (max-width: 360px) {
 
     .brand h2 {
@@ -1403,27 +1396,27 @@ img {
     }
 
     .hero h1 {
-        font-size: 33px;
+        font-size: 32px;
     }
 
     .circle-outer {
-        width: 240px;
-        height: 240px;
+        width: 235px;
+        height: 235px;
     }
 
     .circle-middle {
-        width: 190px;
-        height: 190px;
+        width: 185px;
+        height: 185px;
     }
 
     .circle-inner {
-        width: 145px;
-        height: 145px;
+        width: 140px;
+        height: 140px;
     }
 
     .logo-circle {
-        width: 130px;
-        height: 130px;
+        width: 125px;
+        height: 125px;
     }
 }
 

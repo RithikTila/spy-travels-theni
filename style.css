@@ -950,3 +950,250 @@ body.light-theme .back-top {
   }
 }
 
+/* =====================================
+   MOBILE RESPONSIVE FIX
+   Add this at the END of style.css
+===================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+
+    /* Header */
+    .header,
+    header {
+        width: 100%;
+    }
+
+    .navbar {
+        width: 100%;
+        padding: 12px 5%;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        max-width: 75%;
+    }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        width: 100%;
+        display: block;
+    }
+
+    .nav-links .theme-toggle,
+    .nav-links .btn {
+        width: 100%;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: auto;
+        padding: 65px 5% 45px;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+        width: 100%;
+    }
+
+    .hero-text,
+    .hero-visual {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(32px, 8vw, 48px);
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .logo-circle {
+        width: min(250px, 70vw);
+        height: min(250px, 70vw);
+        margin: 0 auto;
+    }
+
+    /* Quick information */
+    .quick-info {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 25px 5%;
+    }
+
+    /* All sections */
+    section {
+        width: 100%;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .section-title {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    /* Grids */
+    .about-grid,
+    .vehicle-grid,
+    .service-grid,
+    .booking-grid,
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .vehicle-card,
+    .service-card,
+    .about-card,
+    .contact-card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Booking form */
+    .booking-form {
+        width: 100%;
+        padding: 22px;
+    }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    /* Footer */
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .footer-content > * {
+        width: 100%;
+    }
+
+    /* Buttons */
+    button,
+    .btn {
+        max-width: 100%;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 12px 4%;
+    }
+
+    .hero {
+        padding: 50px 4% 35px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .quick-info {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 55px 4%;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .booking-form {
+        padding: 18px;
+    }
+
+    .logo-circle {
+        width: 210px;
+        height: 210px;
+    }
+
+    .back-to-top {
+        right: 15px;
+        bottom: 15px;
+    }
+}
